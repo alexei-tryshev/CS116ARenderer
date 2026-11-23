@@ -40,10 +40,12 @@ fn main() {
 	);
 
     let gemstone_material = Material::new(
-        Vec3::new(0.15, 0.35, 0.95),
-        Vec3::splat(1.0),
-        128.0,
-    );
+		Vec3::new(0.05, 0.45, 1.0),
+		Vec3::new(0.85, 0.95, 1.0),
+		128.0,
+	)
+	.with_optics(2.42, 0.85)
+	.with_absorption(Vec3::new(0.01, 0.01, 0.01));
 
     let gemstone = make_gemstone(
         8,
@@ -53,11 +55,11 @@ fn main() {
 
     scene.add(Box::new(gemstone));
 
-    let floor_material = Material::new(
-        Vec3::new(0.13, 0.13, 0.16),
-        Vec3::splat(0.1),
-        32.0,
-    );
+	let floor_material = Material::new(
+		Vec3::new(0.32, 0.34, 0.38),
+		Vec3::splat(0.12),
+		32.0,
+	);
 
     scene.add(Box::new(Plane::new(
         Vec3::new(0.0, -1.1, 0.0),
