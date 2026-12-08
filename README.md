@@ -33,3 +33,8 @@ This project builds on the CS 116A Lecture 10: Refraction lecture.
 
 
 **3 Academic References**
+
+1. Whitted, T. “An Improved Illumination Model for Shaded Display.” Communications of the ACM, 1980.  
+2. Schlick, C. “An Inexpensive BRDF Model for Physically-Based Rendering.” Computer Graphics Forum, 1994.  
+3. Guy, S., and Soler, C. “Graphics Gems Revisited: Fast and Physically-Based Rendering of Gemstones.” ACM Transactions on Graphics, 2004.
+
