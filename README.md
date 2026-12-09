@@ -38,3 +38,19 @@ This project builds on the CS 116A Lecture 10: Refraction lecture.
 2. Schlick, C. “An Inexpensive BRDF Model for Physically-Based Rendering.” Computer Graphics Forum, 1994.  
 3. Guy, S., and Soler, C. “Graphics Gems Revisited: Fast and Physically-Based Rendering of Gemstones.” ACM Transactions on Graphics, 2004.
 
+
+**Measurement Config**
+
+Resolution: 1200 x 700
+Samples per pixel: 1
+Triangle Count: 144 (gemstone triangles)
+Rendering Threads: 1
+
+
+**Hardware Used for Development**
+
+CPU: 13th Gen Intel(R) Core(TM) i7-13700H (2.40 GHz)
+RAM: 16 GB
+GPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6 GB)
+Intel(R) Iris(R) Xe Graphics (128 MB)
+OS: Windows 11 Pro 
