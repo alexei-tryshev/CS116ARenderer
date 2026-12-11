@@ -54,3 +54,6 @@ RAM: 16 GB
 GPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6 GB)
 Intel(R) Iris(R) Xe Graphics (128 MB)
 OS: Windows 11 Pro 
+
+**5 Minute Demo Video**
+https://youtu.be/osaZ17ZmBHE
